@@ -1,0 +1,97 @@
+[Script Info]
+Title: English (US)
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Top Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Overlap,Trebuchet MS,24,&H00E0F5F8,&H000000FF,&H003A3A3A,&H822F2F30,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback Top,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback Italics,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:07.36,0:00:11.24,Default,Text,0000,0000,0000,,{\fad(0,300)\fnTimes New Roman\fscy180\bord0\shad0\b1\blur0.3\c&H000103&\t(\fscx103\fscy183)\move(320,90,320,87)}Ameku M.D.: Doctor Detective
+Dialogue: 0,0:01:30.03,0:01:37.03,Default,Text,0000,0000,0000,,{\fad(500,500)\bord0.7\blur0.4\shad0\fs12\pos(320,315)\3c&H111510&}This anime is a work of fiction and has no relation to any actual person or organization. The medical\Nprocedures and equipment used in the show may vary from what is used to treat individual symptoms.
+Dialogue: 0,0:02:00.98,0:02:04.98,Default,Text,0000,0000,0000,,{\fad(0,400)\fnTimes New Roman\fs22\b1\fscx90\shad0\blur1\bord1\\c&HF1EFED&\pos(320,310)\3c&H1A1716&}2nd November (Saturday)
+Dialogue: 0,0:03:00.78,0:03:04.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fs15\fax-0.04\c&H5E5A74&\pos(132,87.47)\frz4.906\frx2\fry14}Murota Muneharu
+Dialogue: 0,0:03:00.78,0:03:04.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fs12\fax-0.08\c&H6F8089&\frz4.906\fay0.02\frx2\fry14\pos(312,17)}12/28/1958 (Showa 33) Male
+Dialogue: 0,0:03:00.78,0:03:04.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fs12\fax-0.08\c&H6F8089&\frz4.906\fay0.02\frx2\fry14\pos(296,58.67)}years old
+Dialogue: 0,0:03:04.04,0:03:07.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fax0.03\fnArial\b1\fscx90\fs12\c&HA2A2B0&\frz352.8\pos(194.66,18.66)}drooling and wheezing observed.
+Dialogue: 0,0:03:04.04,0:03:07.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fax0.03\fnArial\b1\fry4\fscx90\fs12\c&HA2A2B0&\frz352.8\pos(187.2,45.34)}history) Emphysema (HOT used
+Dialogue: 0,0:03:04.04,0:03:07.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fax0.03\fnArial\an7\b1\fry4\fscx90\fs12\c&HA2A2B0&\pos(251.73,91.73)\frz352.8}Blood Pressure: 78/46\h\hPulse: 42/min\h\hHeight: 165.3 cm\NWeight: 60.8 kg\h\hTemp: 35.3"C\NSPO2: 96% (10 | O2 FM)\NConsciousness: E2V4M5\NPupils: 1mm, no light reflex\NTendon reflexes: slightly increased\NFace pale with cold sweat (viscous)\NPurpura found on limbs and trunk
+Dialogue: 0,0:03:04.04,0:03:07.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fax0.03\fnArial\an7\b1\fry4\fscx90\fs12\c&H929299&\pos(188.8,209.07)\frz354.6}\NImpaired consciousness, poisoning of central nervous system, \Nautonomic nervous system abnormalities (parasympathetic), \Nbradycardia, miosis, ChE down
+Dialogue: 0,0:03:04.04,0:03:07.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fax0.03\fnArial\an7\b1\fry4\fscx90\fs12\c&H929299&\frz354.6\pos(300.8,270.87)}Whole body CT, blood test, qualitative test \Nconsidering possibility of drug poisoning,
+Dialogue: 0,0:03:04.04,0:03:07.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fax0.03\fay-0.005\fnArial\an7\b1\fry4\fscx90\fs12\c&H929299&\frz354.6\pos(336,297.6)}administration of atropine sulfate, \Nconfirmation of PAM, etc.
+Dialogue: 0,0:03:55.42,0:03:57.92,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fnArial\fs20\fscx90\pos(276,56)\frz15.5}Officer Sakurai
+Dialogue: 0,0:03:55.42,0:03:57.92,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fnArial\fs14\b1\fscx90\frz17.5\pos(316.8,180.33)\c&HEEFEFF&}Sakurai
+Dialogue: 0,0:03:55.42,0:03:57.92,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fnArial\fs8\b1\fscx90\frz16.5\c&HFFFFFF&\pos(281s.87,300.67)}Remind Me Later
+Dialogue: 0,0:03:55.42,0:03:57.92,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fnArial\fs8\b1\fscx90\frz17.1\c&HFFFFFF&\pos(410.67,263.47)}Send a Message
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&HB2561B&\3c&HEBB56F&\move(138,65,102,99)\frz4.749}Name
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&HB2561B&\3c&HEBB56F&\frz4.749\move(388.8,33.6,352.8,67.6)}Sex
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&HB2561B&\3c&HEBB56F&\frz4.749\move(140.27,83.2,104.27,117.2)}Age
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&HB2561B&\3c&HEBB56F&\frz4.749\move(270.4,66.67,234.4,100.67)}Name (Kana)
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord0\shad0\fs8\blur0.3\c&H6B687B&\3c&HEBB56F&\move(211.2,62.4,175.2,96.4)\frz6.588}Murota Muneharu
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord0\shad0\fs8\blur0.3\c&H6B687B&\3c&HEBB56F&\frz6.588\move(365.33,62.4,329.33,96.4)}Murota Muneharu
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord0\shad0\fs8\blur0.3\fax-0.04\c&H6B687B&\3c&HEBB56F&\frz6.588\move(418.67,37.33,382.67,71.33)}M
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord1.7\shad0\fs8\blur0.3\fax-0.04\c&H6B687B&\3c&HFCFEFE&\frz6.588\move(67.73,91.2,31.73,125.2)}December 19, Showa 33
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord0\shad0\fs8\blur0.3\fax-0.04\c&H6B687B&\3c&HFCFEFE&\frz6.588\move(194.13,82.67,158.13,116.67)}years old
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&H5B5A68&\fax-0.02\3c&HE8EAF1&\move(24.53,158.93,-11.47,192.93)\frz6.096}Item Name
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&H5B5A68&\fax-0.02\3c&HE8EAF1&\frz6.096\move(104.53,147.73,68.53,181.73)}Current
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&H5B5A68&\fax-0.02\3c&HE8EAF1&\frz6.096\move(174.93,138.67,138.93,172.67)}Previous
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&H5B5A68&\fax-0.02\3c&HE8EAF1&\move(240.53,130.13,204.53,164.13)\frz7.553\frx0\fry18}Normal Values
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&H5B5A68&\fax-0.02\3c&HE8EAF1&\frz7.553\frx0\fry18\move(288.53,122.13,252.53,156.13)}Comments
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax0.02\c&HB2561B&\3c&HEBB56F&\move(214,50,214,34)\frz8.467\frx350\fry2}Name
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax0.02\c&HB2561B&\3c&HEBB56F&\frz8.467\frx350\fry2\move(218.13,76.8,218.13,60.8)}Age
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax-0.05\c&HB2561B&\3c&HEBB56F&\frz8.467\move(457.07,35.73,457.07,19.73)\frx2\fry12}Name (Kana)
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord0\shad0\fs12\blur0.3\fax-0.05\c&H787685&\3c&HEBB56F&\frz9.467\frx350\fry2\move(348.8,36.8,348.8,20.8)}Murota Muneharu
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord0\shad0\fs12\blur0.3\fax-0.05\c&H787685&\3c&HEBB56F&\frz9.467\frx350\fry2\move(309.33,70.93,309.33,54.93)}years old
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord0\shad0\fs12\blur0.3\fax-0.09\c&H787685&\3c&HEBB56F&\frz9.267\frx350\fry2\move(615.47,16,615.47,0)}Murota Muneharu
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax0.09\c&H787685&\3c&HFDFEFF&\frx350\fry2\move(76.27,101.87,76.27,85.87)\frz10.12}December 19, Showa 33
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax0.18\c&H625972&\3c&HEAEEE9&\frz8.467\frx350\fry2\move(11.2,202.13,11.2,186.13)}Item Name
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax0.08\c&H625972&\3c&HEAEEE9&\frz8.967\frx350\fry2\move(154.67,174.93,154.67,158.93)}Current
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax0.01\c&H625972&\3c&HEAEEE9&\frz8.967\frx350\fry2\move(281.07,152,281.07,136)}Previous
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax-0.05\c&H625972&\3c&HEAEEE9&\frz8.967\move(402.13,129.6,402.13,113.6)\frx0\fry16}Normal Values
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax-0.11\c&H625972&\3c&HEAEEE9&\frz8.967\frx0\fry16\move(483.2,115.2,483.2,99.2)}Comment
+Dialogue: 0,0:14:01.95,0:14:04.95,Default,Text,0000,0000,0000,,{\fnTimes New Roman\fscy180\bord0\shad0\fs18\b1\blur0.3\c&H000103&\pos(174.86,42.29)}Ameku M.D.: Doctor Detective
+Dialogue: 0,0:17:05.79,0:17:08.04,Default,Text,0000,0000,0000,,{\fnGeorgia\bord0.2\shad1\b1\blur0.3\fscx80\fs22\move(472,32,502,32)\frx358\fry352\c&H878381&}Taisho Pharmaceuticals
+Dialogue: 0,0:23:15.71,0:23:18.21,Default,Text,0000,0000,0000,,{\fnArial Black\an8\fax0.02\fs7\blur0.35\bord0\shad0\fay0.045\fscx85\frz353.9\frx3\fry6\4a&H00&\4c&HFEFBEE&\c&HFEFBEE&\3c&HB2988D&\pos(112.57,110.29)}Tenikai General Hospital
+Dialogue: 0,0:23:20.84,0:23:20.96,Default,Text,0000,0000,0000,,{\an8\fnTimes New Roman\fs22\fscx80\fay0.01\fax-0.05\bord0\shad0\b1\blur0.3\frz343.1\frx4\fry354\c&H302F33&\pos(96.53,231.47)}Complaint
+Dialogue: 0,0:23:20.96,0:23:22.96,Default,Text,0000,0000,0000,,{\an8\fnTimes New Roman\fs22\fscx80\fax-0.05\bord0\shad0\b1\blur0.3\frz343.1\frx4\fry354\c&H302F33&\pos(154.67,89.6)}Complaint
+Dialogue: 0,0:23:20.96,0:23:22.96,Default,Text,0000,0000,0000,,{\an8\fnTimes New Roman\fs22\fscx80\fax-0.25\bord0\shad0\blur0.3\frx4\fry354\c&H302F33&\pos(426.66,198.93)\frz350.9}November 14, 2024
+Dialogue: 0,0:23:20.96,0:23:22.96,Default,Text,0000,0000,0000,,{\an7\fnTimes New Roman\fs16\fscx80\fax-0.25\bord0\shad0\blur0.3\frx4\fry354\c&H302F33&\frz344.5\pos(33.6,215.99)}Plaintiff's Attorney (Lead Counsel) {}Tsugumori Kuwashima
+Dialogue: 0,0:23:24.97,0:23:26.47,Default,Text,0000,0000,0000,,{\fnGeorgia\bord0\shad0\blur0.3\b1\fs34\pos(324,141)\frx12\c&H1D1423&}Tokyo District Court
+Dialogue: 0,0:23:24.97,0:23:26.47,Default,Text,0000,0000,0000,,{\fnArial\bord0\shad0\blur0.3\fs22\c&H1D1423&\pos(318.4,288.53)\frx12\fry0\frz0.3483}\N1-1-40A Kusumigaseki, Chiyoda-ku, Tokyo
+Dialogue: 0,0:23:26.47,0:23:28.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\fax-0.09\q2\bord0\shad0\blur0.3\fs22\c&H1D1423&\frz337.3\move(144,186,-240,-100)}\N\h\h1. We demand defendants jointly pay 21,670,500 yen to the plaintiff Suzuhara Momoka, at the rate of 5% per annum\N\h\h\h\h\h\hfrom the day after the date of service of this complaint until payment is made.\N\h2. We demand defendants jointly pay 21,670,500 yen to the plaintiff Suzuhara Soichiro, at the rate of 5% per annum\N\h\h\h\h\hfrom the day after the date of service of this complaint until payment is made.\N3. We demand defendants bear the costs of this lawsuit.
+Dialogue: 0,0:23:26.47,0:23:28.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\fax-0.09\q2\bord0\shad0\blur0.3\fs40\c&H1D1423&\frz337.3\move(214.4,45.87,-169.6,-240.13)}Summary of Demands
+Dialogue: 0,0:23:28.97,0:23:30.47,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HFCFFFC&\frz14.39\pos(33,135)}Suzuhara Momoka
+Dialogue: 0,0:23:28.97,0:23:30.47,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HFCFFFC&\frz14.39\pos(50.67,220.8)}followed instructions for treatment
+Dialogue: 0,0:23:28.97,0:23:30.47,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HFCFFFC&\frz14.39\pos(272,256)}the identified cause
+Dialogue: 0,0:23:28.97,0:23:30.47,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an9\bord0\shad0\blur0.2\fs40\c&H1D1423&\3c&HFCFFFC&\pos(614.93,235.73)\frz13.07}has committed medical \Nmalpractice
+Dialogue: 0,0:23:30.47,0:23:31.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\frz347.2\move(42.67,55.47,42.67,-47.53)}in position.
+Dialogue: 0,0:23:30.47,0:23:31.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\move(34.13,130.13,34.13,27.13)\frz345.7}defense of the hospital staff
+Dialogue: 0,0:23:30.47,0:23:31.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\move(33,214,33,111)\frz344.3}reasonable.
+Dialogue: 0,0:23:30.47,0:23:31.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\move(21.87,293.87,21.87,190.87)\frz342.5}the defendant, Tenikai
+Dialogue: 0,0:23:30.47,0:23:31.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\frz342.5\move(22.4,375.73,22.4,272.73)}attempt.
+Dialogue: 0,0:23:31.97,0:23:34.48,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\pos(205.33,54.4)\frz345.2}Ameku Takao's
+Dialogue: 0,0:23:31.97,0:23:34.48,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\frz344.7\pos(30.4,106.13)}underwent examination
+Dialogue: 0,0:23:31.97,0:23:34.48,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\pos(116.8,230.93)\frz344.8}the defendant, Ameku Takao
+Dialogue: 0,0:23:31.97,0:23:34.48,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\pos(24,289.6)\frz340.7}Vice-Director
+
+ 

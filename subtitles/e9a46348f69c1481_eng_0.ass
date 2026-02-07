@@ -1,0 +1,423 @@
+[Script Info]
+Title: English (US)
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Top Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H82000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Overlap,Trebuchet MS,24,&H00E0F5F8,&H000000FF,&H003A3A3A,&H822F2F30,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback Top,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback Italics,Trebuchet MS,24,&H00EAEAEC,&H000000FF,&H00494747,&H82454545,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:07.36,0:00:11.24,Default,Text,0000,0000,0000,,{\fad(0,300)\fnTimes New Roman\fscy180\bord0\shad0\b1\blur0.3\c&H000103&\t(\fscx103\fscy183)\move(320,90,320,87)}Ameku M.D.: Doctor Detective
+Dialogue: 0,0:01:30.03,0:01:37.03,Default,Text,0000,0000,0000,,{\fad(500,500)\bord0.7\blur0.4\shad0\fs12\pos(320,315)\3c&H111510&}This anime is a work of fiction and has no relation to any actual person or organization. The medical\Nprocedures and equipment used in the show may vary from what is used to treat individual symptoms.
+Dialogue: 0,0:01:34.76,0:01:36.00,Top,Haruka,0000,0000,0000,,No...
+Dialogue: 0,0:01:36.39,0:01:37.39,Top,Haruka,0000,0000,0000,,No!
+Dialogue: 0,0:01:41.07,0:01:42.53,Default,Murota,0000,0000,0000,,{\alpha&H50&}Haruka...
+Dialogue: 0,0:01:44.62,0:01:45.91,Default,Haruka,0000,0000,0000,,No!
+Dialogue: 0,0:01:46.80,0:01:51.17,Top,Murota,0000,0000,0000,,{\alpha&H50&}Haruka! Haruka!
+Dialogue: 0,0:01:47.72,0:01:50.77,Default,Haruka,0000,0000,0000,,No!
+Dialogue: 0,0:01:51.17,0:01:52.20,Default,Yu,0000,0000,0000,,Haruka-san!
+Dialogue: 0,0:01:52.53,0:01:53.63,Default,Yu,0000,0000,0000,,Haruka-san!
+Dialogue: 0,0:01:58.93,0:02:00.42,Default,Yu,0000,0000,0000,,Are you all right?
+Dialogue: 0,0:02:00.98,0:02:04.98,Default,Text,0000,0000,0000,,{\fad(0,400)\fnTimes New Roman\fs22\b1\fscx90\shad0\blur1\bord1\\c&HF1EFED&\pos(320,310)\3c&H1A1716&}2nd November (Saturday)
+Dialogue: 0,0:02:01.35,0:02:03.78,Top,Yu,0000,0000,0000,,You seemed to be having a nightmare.
+Dialogue: 0,0:02:05.67,0:02:07.91,Default,Haruka,0000,0000,0000,,My father...
+Dialogue: 0,0:02:09.90,0:02:12.56,Default,Yu,0000,0000,0000,,He passed away.
+Dialogue: 0,0:02:19.05,0:02:21.46,Default,Yu,0000,0000,0000,,Please rest up for now.
+Dialogue: 0,0:02:34.12,0:02:36.99,Default,Naruse,0000,0000,0000,,You must've killed Professor Murota, too.
+Dialogue: 0,0:02:37.74,0:02:39.26,Default,Yuuta,0000,0000,0000,,Nothing to do with me.
+Dialogue: 0,0:02:39.26,0:02:40.51,Default,Naruse,0000,0000,0000,,Stop messing around!
+Dialogue: 0,0:02:40.51,0:02:44.02,Italics,Naruse,0000,0000,0000,,We know about the trouble \Nwith the grave investigation.
+Dialogue: 0,0:02:44.02,0:02:47.52,Italics,Naruse,0000,0000,0000,,They entered the grave site \Neven though you were dead against it.
+Dialogue: 0,0:02:53.04,0:02:54.01,Default,Takao,0000,0000,0000,,Why?
+Dialogue: 0,0:02:54.01,0:02:55.90,Default,Takao,0000,0000,0000,,Why? Why? Why?
+Dialogue: 0,0:02:55.90,0:02:57.67,Default,Takao,0000,0000,0000,,Why do people burn?
+Dialogue: 1,0:02:58.24,0:03:08.50,Default,Takao,0000,0000,0000,,Humans are 65% oxygen, 18% carbon, 10% hydrogen,\N 3% nitrogen, 1.5% calcium, 1% phosphorus,
+Dialogue: 0,0:03:00.78,0:03:04.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fs15\fax-0.04\c&H5E5A74&\pos(132,87.47)\frz4.906\frx2\fry14}Murota Muneharu
+Dialogue: 0,0:03:00.78,0:03:04.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fs12\fax-0.08\c&H6F8089&\frz4.906\fay0.02\frx2\fry14\pos(312,17)}12/28/1958 (Showa 33) Male
+Dialogue: 0,0:03:00.78,0:03:04.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fs12\fax-0.08\c&H6F8089&\frz4.906\fay0.02\frx2\fry14\pos(296,58.67)}years old
+Dialogue: 0,0:03:04.04,0:03:07.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fax0.03\fnArial\b1\fscx90\fs12\c&HA2A2B0&\frz352.8\pos(194.66,18.66)}drooling and wheezing observed.
+Dialogue: 0,0:03:04.04,0:03:07.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fax0.03\fnArial\b1\fry4\fscx90\fs12\c&HA2A2B0&\frz352.8\pos(187.2,45.34)}history) Emphysema (HOT used
+Dialogue: 0,0:03:04.04,0:03:07.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fax0.03\fnArial\an7\b1\fry4\fscx90\fs12\c&HA2A2B0&\pos(251.73,91.73)\frz352.8}Blood Pressure: 78/46\h\hPulse: 42/min\h\hHeight: 165.3 cm\NWeight: 60.8 kg\h\hTemp: 35.3"C\NSPO2: 96% (10 | O2 FM)\NConsciousness: E2V4M5\NPupils: 1mm, no light reflex\NTendon reflexes: slightly increased\NFace pale with cold sweat (viscous)\NPurpura found on limbs and trunk
+Dialogue: 0,0:03:04.04,0:03:07.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fax0.03\fnArial\an7\b1\fry4\fscx90\fs12\c&H929299&\pos(188.8,209.07)\frz354.6}\NImpaired consciousness, poisoning of central nervous system, \Nautonomic nervous system abnormalities (parasympathetic), \Nbradycardia, miosis, ChE down
+Dialogue: 0,0:03:04.04,0:03:07.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fax0.03\fnArial\an7\b1\fry4\fscx90\fs12\c&H929299&\frz354.6\pos(300.8,270.87)}Whole body CT, blood test, qualitative test \Nconsidering possibility of drug poisoning,
+Dialogue: 0,0:03:04.04,0:03:07.04,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fax0.03\fay-0.005\fnArial\an7\b1\fry4\fscx90\fs12\c&H929299&\frz354.6\pos(336,297.6)}administration of atropine sulfate, \Nconfirmation of PAM, etc.
+Dialogue: 0,0:03:08.50,0:03:11.87,Default,Takao,0000,0000,0000,,with trace amounts of sodium, \Nmagnesium, potassium, and iron.
+Dialogue: 0,0:03:12.37,0:03:17.30,Default,Takao,0000,0000,0000,,Combustion is caused by rapid oxidation and \Nthe subsequent generation of light and heat.
+Dialogue: 0,0:03:17.30,0:03:19.86,Top,Takao,0000,0000,0000,,If we were to use the human body as fuel,
+Dialogue: 0,0:03:19.86,0:03:25.06,Top,Takao,0000,0000,0000,,the most likely cause of spontaneous human\Ncombustion is thought to be alcohol consumption.
+Dialogue: 0,0:03:20.69,0:03:23.00,Default,Mai,0000,0000,0000,,How's Haruka-san doing?
+Dialogue: 0,0:03:23.00,0:03:25.68,Default,Yu,0000,0000,0000,,The shock of it is affecting her pretty badly.
+Dialogue: 0,0:03:25.68,0:03:29.14,Top,Takao,0000,0000,0000,,Many victims are known to have \Nconsumed large amounts of alcohol,
+Dialogue: 0,0:03:25.68,0:03:31.39,Default,Mai,0000,0000,0000,,That's only natural. Her own father died\Nin front of her eyes in such a crazy way.
+Dialogue: 0,0:03:29.14,0:03:33.28,Top,Takao,0000,0000,0000,,and the high concentration of alcohol \Nmay have been a trigger of some kind.
+Dialogue: 0,0:03:31.39,0:03:33.28,Default,Yu,0000,0000,0000,,Yeah, true.
+Dialogue: 0,0:03:33.28,0:03:36.38,Default,Yu,0000,0000,0000,,Dr. Takao is... her usual self, I'm guessing?
+Dialogue: 0,0:03:36.38,0:03:37.67,Default,Mai,0000,0000,0000,,Yeah.
+Dialogue: 0,0:03:38.95,0:03:42.46,Default,Mai,0000,0000,0000,,Why'd Murota-san suddenly burst into flames?
+Dialogue: 0,0:03:42.46,0:03:45.66,Default,Mai,0000,0000,0000,,Did he have some kind of \Nincendiary device planted on him?
+Dialogue: 0,0:03:46.00,0:03:49.35,Default,Yu,0000,0000,0000,,We would've noticed \Nsomething that bulky on his body.
+Dialogue: 0,0:03:50.17,0:03:52.09,Default,Mai,0000,0000,0000,,Good point.
+Dialogue: 0,0:03:55.42,0:03:57.92,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fnArial\fs20\fscx90\pos(276,56)\frz15.5}Officer Sakurai
+Dialogue: 0,0:03:55.42,0:03:57.92,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fnArial\fs14\b1\fscx90\frz17.5\pos(316.8,180.33)\c&HEEFEFF&}Sakurai
+Dialogue: 0,0:03:55.42,0:03:57.92,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fnArial\fs8\b1\fscx90\frz16.5\c&HFFFFFF&\pos(281s.87,300.67)}Remind Me Later
+Dialogue: 0,0:03:55.42,0:03:57.92,Default,Text,0000,0000,0000,,{\bord0\shad0\blur0.3\fnArial\fs8\b1\fscx90\frz17.1\c&HFFFFFF&\pos(410.67,263.47)}Send a Message
+Dialogue: 0,0:03:55.90,0:03:57.28,Default,Yu,0000,0000,0000,,Sakurai-san?
+Dialogue: 0,0:03:59.30,0:04:01.93,Default,Yu,0000,0000,0000,,Thanks for all your hard work. \NHas something happened?
+Dialogue: 0,0:04:01.93,0:04:06.44,Default,Takao,0000,0000,0000,,The generation of plasma,\Nor possibly the wick effect...
+Dialogue: 0,0:04:04.76,0:04:06.43,Top,Yu,0000,0000,0000,,Uh...
+Dialogue: 0,0:04:06.43,0:04:09.90,Default,Yu,0000,0000,0000,,Dr. Takao. Sakurai-san \Nwants a word with you.
+Dialogue: 0,0:04:10.40,0:04:11.99,Default,Takao,0000,0000,0000,,Sakurai?
+Dialogue: 0,0:04:13.90,0:04:14.77,Default,Takao,0000,0000,0000,,Give it here.
+Dialogue: 0,0:04:15.66,0:04:20.05,Default,Takao,0000,0000,0000,,Sakurai, did you look into the hospitalization \Nhistory of Murota's wife and daughter?
+Dialogue: 0,0:04:20.05,0:04:20.99,Default,Yu,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:20.05,0:04:21.99,Top Italics,Sakurai,0000,0000,0000,,Well, about that...
+Dialogue: 0,0:04:24.00,0:04:25.49,Default,Takao,0000,0000,0000,,As I thought.
+Dialogue: 0,0:04:25.96,0:04:27.78,Default,Takao,0000,0000,0000,,One more thing.
+Dialogue: 0,0:04:27.78,0:04:32.00,Default,Takao,0000,0000,0000,,The police autopsy still hasn't ascertained\NMurota's cause of death, right?
+Dialogue: 0,0:04:32.39,0:04:35.48,Italics,Sakurai,0000,0000,0000,,Right. Looks like it'll still be quite a while.
+Dialogue: 0,0:04:35.48,0:04:37.24,Default,Takao,0000,0000,0000,,Got it. Later.
+Dialogue: 0,0:04:37.24,0:04:39.51,Italics,Sakurai,0000,0000,0000,,Huh? Wait, I still need to—
+Dialogue: 0,0:04:40.34,0:04:41.73,Default,Takao,0000,0000,0000,,Damn it.
+Dialogue: 0,0:04:42.19,0:04:45.01,Default,Takao,0000,0000,0000,,I still don't have the \Nlast piece of the puzzle.
+Dialogue: 0,0:04:46.00,0:04:48.54,Default,Takao,0000,0000,0000,,If only we had a sample of Murota's blood...
+Dialogue: 0,0:04:49.52,0:04:51.23,Default,Yu,0000,0000,0000,,A blood sample, huh?
+Dialogue: 0,0:04:52.48,0:04:53.77,Default,Mai,0000,0000,0000,,Um...
+Dialogue: 0,0:04:55.02,0:04:56.28,Default,Takao,0000,0000,0000,,What is it, Mai?
+Dialogue: 0,0:04:56.28,0:04:58.45,Default,Mai,0000,0000,0000,,We {\i1}do{\i0} have a blood sample.
+Dialogue: 0,0:04:58.45,0:04:59.71,Default,Takao,0000,0000,0000,,What?!
+Dialogue: 0,0:04:59.71,0:05:01.99,Default,Mai,0000,0000,0000,,I took some right before the fire.
+Dialogue: 0,0:05:02.34,0:05:07.91,Default,Mai,0000,0000,0000,,The sample should've been sent for testing.
+Dialogue: 0,0:05:07.91,0:05:09.35,Default,Takao,0000,0000,0000,,Huh?
+Dialogue: 0,0:05:09.35,0:05:12.83,Default,Takao,0000,0000,0000,,But we don't have \Nany blood results for Murota.
+Dialogue: 0,0:05:12.83,0:05:14.30,Default,Mai,0000,0000,0000,,Weird.
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&HB2561B&\3c&HEBB56F&\move(138,65,102,99)\frz4.749}Name
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&HB2561B&\3c&HEBB56F&\frz4.749\move(388.8,33.6,352.8,67.6)}Sex
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&HB2561B&\3c&HEBB56F&\frz4.749\move(140.27,83.2,104.27,117.2)}Age
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&HB2561B&\3c&HEBB56F&\frz4.749\move(270.4,66.67,234.4,100.67)}Name (Kana)
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord0\shad0\fs8\blur0.3\c&H6B687B&\3c&HEBB56F&\move(211.2,62.4,175.2,96.4)\frz6.588}Murota Muneharu
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord0\shad0\fs8\blur0.3\c&H6B687B&\3c&HEBB56F&\frz6.588\move(365.33,62.4,329.33,96.4)}Murota Muneharu
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord0\shad0\fs8\blur0.3\fax-0.04\c&H6B687B&\3c&HEBB56F&\frz6.588\move(418.67,37.33,382.67,71.33)}M
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord1.7\shad0\fs8\blur0.3\fax-0.04\c&H6B687B&\3c&HFCFEFE&\frz6.588\move(67.73,91.2,31.73,125.2)}December 19, Showa 33
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord0\shad0\fs8\blur0.3\fax-0.04\c&H6B687B&\3c&HFCFEFE&\frz6.588\move(194.13,82.67,158.13,116.67)}years old
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&H5B5A68&\fax-0.02\3c&HE8EAF1&\move(24.53,158.93,-11.47,192.93)\frz6.096}Item Name
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&H5B5A68&\fax-0.02\3c&HE8EAF1&\frz6.096\move(104.53,147.73,68.53,181.73)}Current
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&H5B5A68&\fax-0.02\3c&HE8EAF1&\frz6.096\move(174.93,138.67,138.93,172.67)}Previous
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&H5B5A68&\fax-0.02\3c&HE8EAF1&\move(240.53,130.13,204.53,164.13)\frz7.553\frx0\fry18}Normal Values
+Dialogue: 0,0:05:13.67,0:05:17.30,Default,Text,0000,0000,0000,,{\bord2\shad0\fs8\blur0.3\c&H5B5A68&\fax-0.02\3c&HE8EAF1&\frz7.553\frx0\fry18\move(288.53,122.13,252.53,156.13)}Comments
+Dialogue: 0,0:05:14.30,0:05:19.42,Default,Yu,0000,0000,0000,,Maybe the lab decided testing a sample\Nfrom a deceased patient was unnecessary?
+Dialogue: 0,0:05:21.94,0:05:23.94,Default,Takao,0000,0000,0000,,Get them to do those tests {\i1}now{\i0}.
+Dialogue: 0,0:05:29.96,0:05:31.96,Default,Yu,0000,0000,0000,,What in the world?
+Dialogue: 0,0:05:31.96,0:05:33.19,Default,Mai,0000,0000,0000,,That's awful.
+Dialogue: 0,0:05:33.57,0:05:36.40,Default,Takao,0000,0000,0000,,Liver and kidney damage, \Ncoagulation abnormalities,
+Dialogue: 0,0:05:36.40,0:05:38.95,Default,Takao,0000,0000,0000,,bloody stools, impaired consciousness...
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax0.02\c&HB2561B&\3c&HEBB56F&\move(214,50,214,34)\frz8.467\frx350\fry2}Name
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax0.02\c&HB2561B&\3c&HEBB56F&\frz8.467\frx350\fry2\move(218.13,76.8,218.13,60.8)}Age
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax-0.05\c&HB2561B&\3c&HEBB56F&\frz8.467\move(457.07,35.73,457.07,19.73)\frx2\fry12}Name (Kana)
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord0\shad0\fs12\blur0.3\fax-0.05\c&H787685&\3c&HEBB56F&\frz9.467\frx350\fry2\move(348.8,36.8,348.8,20.8)}Murota Muneharu
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord0\shad0\fs12\blur0.3\fax-0.05\c&H787685&\3c&HEBB56F&\frz9.467\frx350\fry2\move(309.33,70.93,309.33,54.93)}years old
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord0\shad0\fs12\blur0.3\fax-0.09\c&H787685&\3c&HEBB56F&\frz9.267\frx350\fry2\move(615.47,16,615.47,0)}Murota Muneharu
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax0.09\c&H787685&\3c&HFDFEFF&\frx350\fry2\move(76.27,101.87,76.27,85.87)\frz10.12}December 19, Showa 33
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax0.18\c&H625972&\3c&HEAEEE9&\frz8.467\frx350\fry2\move(11.2,202.13,11.2,186.13)}Item Name
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax0.08\c&H625972&\3c&HEAEEE9&\frz8.967\frx350\fry2\move(154.67,174.93,154.67,158.93)}Current
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax0.01\c&H625972&\3c&HEAEEE9&\frz8.967\frx350\fry2\move(281.07,152,281.07,136)}Previous
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax-0.05\c&H625972&\3c&HEAEEE9&\frz8.967\move(402.13,129.6,402.13,113.6)\frx0\fry16}Normal Values
+Dialogue: 0,0:05:39.94,0:05:42.44,Default,Text,0000,0000,0000,,{\bord2\shad0\fs12\blur0.3\fax-0.11\c&H625972&\3c&HEAEEE9&\frz8.967\frx0\fry16\move(483.2,115.2,483.2,99.2)}Comment
+Dialogue: 0,0:05:45.70,0:05:48.13,Flashback,Aoi,0000,0000,0000,,{\fad(300,300)\pos(222.29,73.14)}It was an ancient document \Nregarding the onmyoji, Ashiya Enzo.
+Dialogue: 0,0:05:46.52,0:05:49.05,Flashback,Murota,0000,0000,0000,,{\fad(300,300)\pos(408.57,324.57)}Since then, she's quit her job \Nand returned home to take care of me.
+Dialogue: 0,0:05:49.05,0:05:51.16,Flashback,Paramedic A,0000,0000,0000,,{\fad(300,300)\pos(443.14,90.86)}Vomiting and black stools\N the past few hours.
+Dialogue: 0,0:05:50.33,0:05:52.31,Flashback,Paramedic A,0000,0000,0000,,{\fad(300,300)\pos(230.29,329.14)}Showing signs of\Nimpaired consciousness.
+Dialogue: 0,0:05:51.96,0:05:54.58,Flashback,Sakurai,0000,0000,0000,,{\fad(300,300)\pos(177.14,92.86)}The victim's surroundings \Nare suspiciously unaffected.
+Dialogue: 0,0:05:54.17,0:05:55.67,Flashback,Sakurai,0000,0000,0000,,{\fad(300,300)\pos(465.43,311.71)}Only the corpse\Nburned to ashes.
+Dialogue: 0,0:06:06.36,0:06:07.65,Default,Takao,0000,0000,0000,,There's no time.
+Dialogue: 0,0:06:08.14,0:06:09.60,Default,Takao,0000,0000,0000,,Let's go, Kotori.
+Dialogue: 0,0:06:09.60,0:06:11.69,Default,Yu,0000,0000,0000,,Huh? G-Go where?
+Dialogue: 0,0:06:11.69,0:06:13.24,Default,Takao,0000,0000,0000,,Just hurry up and get your car.
+Dialogue: 0,0:06:14.37,0:06:17.86,Default,Yu,0000,0000,0000,,Um, my car was burnt to a crisp.
+Dialogue: 0,0:06:17.86,0:06:22.55,Default,Takao,0000,0000,0000,,What? Why haven't you bought\N a new one yet? You're so useless.
+Dialogue: 0,0:06:22.55,0:06:23.98,Default,Yu,0000,0000,0000,,Don't be so unreasonable.
+Dialogue: 0,0:06:23.98,0:06:25.47,Default,Mai,0000,0000,0000,,Dr. Kotori.
+Dialogue: 0,0:06:28.87,0:06:31.48,Default,Mai,0000,0000,0000,,Go ahead and take my bike.
+Dialogue: 0,0:06:31.48,0:06:33.30,Default,Takao,0000,0000,0000,,Nice one, Mai.
+Dialogue: 0,0:06:34.21,0:06:38.47,Default,Takao,0000,0000,0000,,It's time I gave you \Nmy diagnosis of this mystery.
+Dialogue: 0,0:07:00.73,0:07:02.23,Default,Takao,0000,0000,0000,,Checkmate.
+Dialogue: 0,0:07:05.09,0:07:06.54,Default,Yu,0000,0000,0000,,You're...
+Dialogue: 0,0:07:06.54,0:07:09.04,Default,Takao,0000,0000,0000,,I've already contacted the police.
+Dialogue: 0,0:07:09.04,0:07:10.49,Default,Takao,0000,0000,0000,,So give it up.
+Dialogue: 0,0:07:13.33,0:07:15.33,Default,Takao,0000,0000,0000,,Kagaya Masashi.
+Dialogue: 0,0:07:18.26,0:07:21.05,Default,Yu,0000,0000,0000,,Kagaya-san, what are you...
+Dialogue: 0,0:07:22.12,0:07:24.13,Default,Yu,0000,0000,0000,,This smell. Gasoline?
+Dialogue: 0,0:07:24.13,0:07:26.39,Default,Takao,0000,0000,0000,,He's trying to burn down the storage room.
+Dialogue: 0,0:07:26.39,0:07:29.11,Default,Yu,0000,0000,0000,,Huh? Why would he do that?
+Dialogue: 0,0:07:29.11,0:07:31.43,Default,Takao,0000,0000,0000,,He's trying to destroy the evidence.
+Dialogue: 0,0:07:31.43,0:07:32.96,Default,Yu,0000,0000,0000,,Evidence?
+Dialogue: 0,0:07:34.16,0:07:36.02,Default,Takao,0000,0000,0000,,From the very start, this case...
+Dialogue: 0,0:07:36.02,0:07:39.69,Default,Takao,0000,0000,0000,,was an amalgamation of \Nvarious crimes and coincidences.
+Dialogue: 0,0:07:39.95,0:07:42.75,Default,Takao,0000,0000,0000,,So it looked more complicated\Nthan it actually was.
+Dialogue: 0,0:07:43.55,0:07:48.00,Default,Takao,0000,0000,0000,,It was as if the onmyoji's curse \Nreally had caused all of it.
+Dialogue: 0,0:07:48.45,0:07:51.70,Default,Takao,0000,0000,0000,,The first event: the cryptococcus incident.
+Dialogue: 0,0:07:51.70,0:07:55.20,Default,Takao,0000,0000,0000,,The second event: \NKuramoto Aoi burned to death.
+Dialogue: 0,0:07:55.20,0:07:59.21,Default,Takao,0000,0000,0000,,The third event: Ikari's coffin fire.
+Dialogue: 0,0:07:59.21,0:08:02.21,Default,Takao,0000,0000,0000,,The fourth event: Murota burned to death.
+Dialogue: 0,0:08:02.91,0:08:06.96,Default,Takao,0000,0000,0000,,Oh, and there was a side event where you \Ngot threatened, and your car was set on fire.
+Dialogue: 0,0:08:06.96,0:08:08.22,Default,Yu,0000,0000,0000,,A {\i1}side{\i0} event?
+Dialogue: 0,0:08:08.69,0:08:13.58,Default,Takao,0000,0000,0000,,Ashiya Yuuta's actions were the result of \Nhis hatred for you and his fanaticism of Enzo.
+Dialogue: 0,0:08:13.58,0:08:16.53,Default,Takao,0000,0000,0000,,He had nothing to do with the other events.
+Dialogue: 0,0:08:17.22,0:08:20.58,Default,Takao,0000,0000,0000,,The "curse" on Murota and Ikari\N that started everything off
+Dialogue: 0,0:08:20.58,0:08:24.74,Default,Takao,0000,0000,0000,,was definitely caused by the cryptococcus.
+Dialogue: 0,0:08:25.27,0:08:28.84,Default,Takao,0000,0000,0000,,However, the second and fourth events \Nare the important ones here.
+Dialogue: 0,0:08:28.84,0:08:32.45,Default,Takao,0000,0000,0000,,They're the reason this guy's trying \Nto burn down this storage room.
+Dialogue: 0,0:08:32.45,0:08:34.40,Default,Yu,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:08:34.40,0:08:36.45,Default,Takao,0000,0000,0000,,If we search this storage room,
+Dialogue: 0,0:08:36.45,0:08:40.79,Default,Takao,0000,0000,0000,,we'll find the item that's the trick to \Ntriggering the spontaneous human combustion
+Dialogue: 0,0:08:40.79,0:08:42.96,Default,Takao,0000,0000,0000,,that killed both Kuramoto Aoi and Murota.
+Dialogue: 0,0:08:42.96,0:08:44.21,Default,Yu,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:44.21,0:08:45.64,Default,Yu,0000,0000,0000,,The trick?
+Dialogue: 0,0:08:45.64,0:08:47.89,Default,Yu,0000,0000,0000,,What in the world is in here?
+Dialogue: 0,0:08:49.43,0:08:50.85,Default,Takao,0000,0000,0000,,White phosphorus.
+Dialogue: 0,0:08:52.97,0:08:54.59,Default,Yu,0000,0000,0000,,White phosphorus?
+Dialogue: 0,0:08:55.19,0:08:59.73,Default,Takao,0000,0000,0000,,White phosphorus is an allotrope \Nof phosphorus that's highly toxic.
+Dialogue: 0,0:09:00.06,0:09:02.84,Default,Takao,0000,0000,0000,,A lethal dose for humans \Nis about 50 milligrams.
+Dialogue: 0,0:09:02.84,0:09:06.61,Default,Takao,0000,0000,0000,,Taking more causes a variety of \Nsymptoms from gastrointestinal damage,
+Dialogue: 0,0:09:06.61,0:09:09.61,Default,Takao,0000,0000,0000,,like vomiting, diarrhea, \Nkidney and liver damage,
+Dialogue: 0,0:09:09.61,0:09:14.50,Default,Takao,0000,0000,0000,,and coagulation abnormalities \Nthat may lead to death within a few hours.
+Dialogue: 0,0:09:15.10,0:09:19.82,Default,Takao,0000,0000,0000,,When Murota was brought to the ER, he already\N had acute white phosphorus poisoning.
+Dialogue: 0,0:09:19.82,0:09:21.48,Default,Yu,0000,0000,0000,,White phosphorus poisoning?
+Dialogue: 0,0:09:22.10,0:09:26.04,Default,Takao,0000,0000,0000,,The toxicity of white phosphorus \Nisn't the only dangerous thing about it.
+Dialogue: 0,0:09:26.34,0:09:30.98,Default,Takao,0000,0000,0000,,Its ignition point is unusually low, \Nmaking it highly pyrophoric.
+Dialogue: 0,0:09:31.42,0:09:35.68,Default,Takao,0000,0000,0000,,And white phosphorus matches \Nare stored in this room.
+Dialogue: 0,0:09:35.68,0:09:37.96,Default,Yu,0000,0000,0000,,White phosphorus matches?
+Dialogue: 0,0:09:37.96,0:09:42.73,Default,Takao,0000,0000,0000,,Matches made with white phosphorus \Ninstead of the more common red phosphorus.
+Dialogue: 0,0:09:43.00,0:09:45.03,Default,Takao,0000,0000,0000,,Their ignition point is 50ºC.
+Dialogue: 0,0:09:45.46,0:09:50.05,Default,Takao,0000,0000,0000,,Depending on the humidity, they can ignite\Nspontaneously at even lower temperatures.
+Dialogue: 0,0:09:50.48,0:09:54.45,Default,Takao,0000,0000,0000,,They were invented in the 1830s \Nand exploded in popularity,
+Dialogue: 0,0:09:54.45,0:09:58.79,Default,Takao,0000,0000,0000,,but their toxicity and tendency to \Nspontaneously ignite caused many issues.
+Dialogue: 0,0:09:59.38,0:10:03.73,Default,Takao,0000,0000,0000,,Japan banned the manufacture of them in 1921.
+Dialogue: 0,0:10:04.45,0:10:08.17,Default,Takao,0000,0000,0000,,White phosphorus matches that \Nshouldn't exist in our present era...
+Dialogue: 0,0:10:08.17,0:10:11.97,Default,Takao,0000,0000,0000,,{\t(3540,3770,\c&HFDFFFD&\3c&HFDFFFD&\4c&HFDFFFD&)}are currently in that safe over there.
+Dialogue: 0,0:10:14.01,0:10:15.57,Default,Kagaya,0000,0000,0000,,You have good eyes.
+Dialogue: 0,0:10:16.76,0:10:18.23,Default,Yu,0000,0000,0000,,Matches?
+Dialogue: 0,0:10:19.42,0:10:21.64,Default,Yu,0000,0000,0000,,That means Kuramoto-san's\N death was caused by...
+Dialogue: 0,0:10:21.64,0:10:22.64,Default,Takao,0000,0000,0000,,Yeah.
+Dialogue: 0,0:10:22.99,0:10:27.60,Default,Takao,0000,0000,0000,,The matches Murota gave Kuramoto Aoi\N were white phosphorus ones.
+Dialogue: 0,0:10:28.05,0:10:32.73,Default,Takao,0000,0000,0000,,That night, she turned up her heater\Nand the matches spontaneously ignited.
+Dialogue: 0,0:10:32.73,0:10:34.74,Default,Takao,0000,0000,0000,,That one was an accident.
+Dialogue: 0,0:10:35.00,0:10:37.74,Default,Takao,0000,0000,0000,,Murota's fire was triggered the same way.
+Dialogue: 0,0:10:38.31,0:10:41.54,Default,Takao,0000,0000,0000,,At the time, Murota had \Nwhite phosphorus matches on him.
+Dialogue: 0,0:10:41.88,0:10:45.14,Default,Takao,0000,0000,0000,,The heat from the electric blanket \Nthe paramedics wrapped him in
+Dialogue: 0,0:10:45.14,0:10:51.00,Default,Takao,0000,0000,0000,,caused the white phosphorus matches \Nin his chest pocket to spontaneously ignite.
+Dialogue: 0,0:10:51.43,0:10:56.60,Default,Takao,0000,0000,0000,,This was the trick that was used to \Ncause spontaneous human combustion.
+Dialogue: 0,0:10:57.26,0:11:00.38,Default,Sakurai,0000,0000,0000,,Excuse us. Apologies for the delay.
+Dialogue: 0,0:11:01.76,0:11:03.01,Default,Naruse,0000,0000,0000,,Gasoline?
+Dialogue: 0,0:11:04.92,0:11:07.77,Default,Sakurai,0000,0000,0000,,So what kind of situation \Nare we dealing with here?
+Dialogue: 0,0:11:17.85,0:11:18.85,Default,Naruse,0000,0000,0000,,Why, you!
+Dialogue: 0,0:11:19.60,0:11:22.00,Default,Kagaya,0000,0000,0000,,Don't come any closer.
+Dialogue: 0,0:11:23.12,0:11:24.45,Default,Kagaya,0000,0000,0000,,Don't worry.
+Dialogue: 0,0:11:24.86,0:11:26.72,Default,Kagaya,0000,0000,0000,,I won't run.
+Dialogue: 0,0:11:27.80,0:11:30.13,Default,Sakurai,0000,0000,0000,,Kagaya-san, what's the meaning of this?
+Dialogue: 0,0:11:30.13,0:11:34.27,Default,Kagaya,0000,0000,0000,,I used white phosphorus \Nmatches to murder Murota.
+Dialogue: 0,0:11:35.02,0:11:39.28,Default,Kagaya,0000,0000,0000,,I switched his normal matches\Nwith the ones in this storage room.
+Dialogue: 0,0:11:39.28,0:11:41.51,Default,Kagaya,0000,0000,0000,,And I did it all on my own.
+Dialogue: 0,0:11:41.51,0:11:43.25,Default,Sakurai,0000,0000,0000,,So you were behind it?
+Dialogue: 0,0:11:43.25,0:11:44.85,Default,Kagaya,0000,0000,0000,,Yeah, that's right.
+Dialogue: 0,0:11:45.21,0:11:50.81,Default,Kagaya,0000,0000,0000,,That man was planning to make me work \Nfor him for the rest of my life. Like a slave.
+Dialogue: 0,0:11:51.32,0:11:53.69,Default,Kagaya,0000,0000,0000,,I just wanted to get back at him.
+Dialogue: 0,0:11:54.26,0:11:58.68,Default,Kagaya,0000,0000,0000,,Now, I just need to burn this storage room\N down to get rid of the evidence.
+Dialogue: 0,0:11:58.68,0:11:59.97,Default,Naruse,0000,0000,0000,,You bastard.
+Dialogue: 0,0:12:00.44,0:12:03.70,Default,Takao,0000,0000,0000,,Yes, you have no choice but\N to burn down this storage room.
+Dialogue: 0,0:12:05.41,0:12:07.79,Default,Takao,0000,0000,0000,,Because you can't open the safe.
+Dialogue: 0,0:12:11.34,0:12:12.79,Default,Yu,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:12:14.11,0:12:19.24,Default,Takao,0000,0000,0000,,Well, now that everyone's here, \NI'm done warming up.
+Dialogue: 0,0:12:19.66,0:12:23.38,Default,Takao,0000,0000,0000,,Let's talk about the third event: \NIkari's coffin fire.
+Dialogue: 0,0:12:23.38,0:12:28.35,Default,Takao,0000,0000,0000,,The goal of that event was to leave\N an ignition device as evidence.
+Dialogue: 0,0:12:28.35,0:12:30.28,Default,Naruse,0000,0000,0000,,Leave evidence?
+Dialogue: 0,0:12:30.28,0:12:31.96,Default,Sakurai,0000,0000,0000,,Why do something like that?
+Dialogue: 0,0:12:33.57,0:12:35.82,Default,Takao,0000,0000,0000,,To protect the true culprit.
+Dialogue: 0,0:12:35.82,0:12:37.63,Default,Yu,0000,0000,0000,,Huh? The true culprit?
+Dialogue: 0,0:12:37.63,0:12:38.75,Default,Kagaya,0000,0000,0000,,Wh-What are you—
+Dialogue: 0,0:12:38.75,0:12:41.62,Default,Takao,0000,0000,0000,,The only thing you did \Nwas plant a bomb in a coffin.
+Dialogue: 0,0:12:41.62,0:12:45.58,Default,Takao,0000,0000,0000,,You discovered the real culprit's plan \Nafter the death of Kuramoto Aoi,
+Dialogue: 0,0:12:45.58,0:12:48.83,Default,Takao,0000,0000,0000,,and wanted to create an alibi for them.
+Dialogue: 0,0:12:48.83,0:12:50.70,Default,Yu,0000,0000,0000,,An alibi?
+Dialogue: 0,0:12:50.70,0:12:54.76,Default,Yu,0000,0000,0000,,Burning Ikari-san's corpse created an alibi?
+Dialogue: 0,0:12:54.76,0:12:58.17,Default,Takao,0000,0000,0000,,The source of the fire \Nin that incident was clear.
+Dialogue: 0,0:12:58.17,0:13:00.34,Default,Takao,0000,0000,0000,,The ignition device \Ncould only have been set
+Dialogue: 0,0:13:00.34,0:13:04.40,Default,Takao,0000,0000,0000,,from the day the coffin was sent to the \Nfuneral home until the beginning of the wake.
+Dialogue: 0,0:13:04.40,0:13:07.25,Default,Takao,0000,0000,0000,,So it had to be someone \Nwho attended the wake.
+Dialogue: 0,0:13:07.66,0:13:12.06,Default,Takao,0000,0000,0000,,The true culprit would eventually use the white \Nphosphorus matches to burn Murota to death.
+Dialogue: 0,0:13:12.06,0:13:15.35,Default,Takao,0000,0000,0000,,He used that device so people \Nwouldn't suspect the true culprit.
+Dialogue: 0,0:13:15.81,0:13:20.86,Default,Takao,0000,0000,0000,,Worst-case scenario, he planned \Nto turn himself in and take all the blame.
+Dialogue: 0,0:13:20.86,0:13:22.74,Default,Sakurai,0000,0000,0000,,The true culprit?
+Dialogue: 0,0:13:22.74,0:13:24.61,Default,Naruse,0000,0000,0000,,So who's {\i1}really{\i0} behind this?
+Dialogue: 0,0:13:25.54,0:13:32.83,Default,Takao,0000,0000,0000,,A person Kagaya's willing to create\Nan alibi for and also take the blame for.
+Dialogue: 0,0:13:33.50,0:13:39.39,Default,Takao,0000,0000,0000,,Someone who can switch out matches and \Nmix white phosphorus into the victim's food.
+Dialogue: 0,0:13:39.39,0:13:43.46,Default,Takao,0000,0000,0000,,A person who is close to Murota \Nand has the ability to open the safe.
+Dialogue: 0,0:13:45.43,0:13:47.97,Default,Takao,0000,0000,0000,,The only person who \Nmeets all the criteria is...
+Dialogue: 0,0:13:54.28,0:13:55.61,Default,Takao,0000,0000,0000,,You.
+Dialogue: 0,0:13:58.19,0:14:00.12,Default,Takao,0000,0000,0000,,Murota Haruka.
+Dialogue: 0,0:14:01.95,0:14:04.95,Default,Text,0000,0000,0000,,{\fnTimes New Roman\fscy180\bord0\shad0\fs18\b1\blur0.3\c&H000103&\pos(174.86,42.29)}Ameku M.D.: Doctor Detective
+Dialogue: 0,0:14:05.53,0:14:06.41,Default,Naruse,0000,0000,0000,,Huh?
+Dialogue: 0,0:14:07.66,0:14:09.42,Default,Yu,0000,0000,0000,,Haruka-san's the culprit?
+Dialogue: 0,0:14:09.42,0:14:11.03,Default,Kagaya,0000,0000,0000,,Haruka-san has nothing to do with it.
+Dialogue: 0,0:14:11.03,0:14:14.04,Default,Kagaya,0000,0000,0000,,She had no reason to kill her own father!
+Dialogue: 0,0:14:14.04,0:14:15.70,Default,Takao,0000,0000,0000,,There's motive all right.
+Dialogue: 0,0:14:16.92,0:14:19.62,Default,Takao,0000,0000,0000,,All the times she and \Nher mother were hospitalized.
+Dialogue: 0,0:14:21.01,0:14:27.01,Default,Sakurai,0000,0000,0000,,Weren't they only hospitalized for a few broken \Nbones and bruises at various general hospitals?
+Dialogue: 0,0:14:27.01,0:14:31.26,Default,Takao,0000,0000,0000,,"Various" general hospitals. \NThat's the key word there.
+Dialogue: 0,0:14:31.68,0:14:35.09,Default,Takao,0000,0000,0000,,Patients usually don't go to \Ndifferent hospitals for the same injuries.
+Dialogue: 0,0:14:35.09,0:14:39.45,Default,Takao,0000,0000,0000,,Only a certain type of patient goes to a \Ndifferent hospital every time they get injured.
+Dialogue: 0,0:14:39.45,0:14:40.90,Default,Yu,0000,0000,0000,,You mean...
+Dialogue: 0,0:14:41.94,0:14:43.77,Default,Takao,0000,0000,0000,,Victims of domestic abuse.
+Dialogue: 0,0:14:44.65,0:14:47.03,Default,Takao,0000,0000,0000,,Because the violence is within the family,
+Dialogue: 0,0:14:47.03,0:14:51.35,Default,Takao,0000,0000,0000,,victims often fear the eyes of others \Nand try to avoid using the same hospital.
+Dialogue: 0,0:14:51.91,0:14:54.91,Default,Takao,0000,0000,0000,,Didn't Murota say his wife passed away?
+Dialogue: 0,0:14:54.91,0:15:01.02,Default,Yu,0000,0000,0000,,Y-Yeah. That's why Haruka-san \Ncame back to take care of her father.
+Dialogue: 0,0:15:01.02,0:15:02.89,Default,Takao,0000,0000,0000,,It sounds like a sweet story,
+Dialogue: 0,0:15:02.89,0:15:07.51,Default,Takao,0000,0000,0000,,but it takes on a different slant if we\N consider the possibility of domestic abuse.
+Dialogue: 0,0:15:07.51,0:15:14.01,Default,Takao,0000,0000,0000,,X-rays for both Murota's wife and Haruka show\N a history of multiple terrible bone fractures.
+Dialogue: 0,0:15:14.86,0:15:16.11,Default,Yu,0000,0000,0000,,Wait, so...
+Dialogue: 0,0:15:16.11,0:15:17.24,Default,Takao,0000,0000,0000,,Yeah.
+Dialogue: 0,0:15:17.24,0:15:20.91,Default,Takao,0000,0000,0000,,Haruka believes Murota killed her mother...
+Dialogue: 0,0:15:21.64,0:15:24.65,Default,Takao,0000,0000,0000,,and came back to get revenge.
+Dialogue: 0,0:15:25.33,0:15:28.76,Default,Takao,0000,0000,0000,,But while he may have been getting on\N in years, he was still an adult male.
+Dialogue: 0,0:15:28.76,0:15:32.16,Default,Takao,0000,0000,0000,,The fear from years of \Nviolence was still there.
+Dialogue: 0,0:15:33.17,0:15:35.81,Default,Takao,0000,0000,0000,,There were only so many things you could do.
+Dialogue: 0,0:15:36.95,0:15:40.36,Default,Takao,0000,0000,0000,,You switched out the matches \Nin hopes of causing a fire,
+Dialogue: 0,0:15:40.36,0:15:42.79,Default,Takao,0000,0000,0000,,but found they didn't ignite\N as easily as you'd hoped.
+Dialogue: 0,0:15:43.43,0:15:47.00,Default,Takao,0000,0000,0000,,To your surprise, Murota and Ikari \Nsuddenly started getting sick,
+Dialogue: 0,0:15:47.00,0:15:49.17,Default,Takao,0000,0000,0000,,Kuramoto Aoi burned to death,
+Dialogue: 0,0:15:49.17,0:15:51.83,Default,Takao,0000,0000,0000,,and Ikari's coffin burst into flames.
+Dialogue: 0,0:15:53.26,0:15:57.60,Default,Takao,0000,0000,0000,,You had no idea what was going on. \NI'm sure you were very confused.
+Dialogue: 0,0:15:58.06,0:16:00.08,Default,Takao,0000,0000,0000,,Even so, Murota didn't die.
+Dialogue: 0,0:16:00.08,0:16:06.23,Default,Takao,0000,0000,0000,,Feeling cornered, you decided to risk \Nfeeding him the white phosphorus directly.
+Dialogue: 0,0:16:06.87,0:16:09.34,Default,Takao,0000,0000,0000,,As a result, the white \Nphosphorus poisoned Murota,
+Dialogue: 0,0:16:09.34,0:16:14.62,Default,Takao,0000,0000,0000,,and flames enveloped him when the matches \Nin his chest pocket coincidentally ignited.
+Dialogue: 0,0:16:15.26,0:16:19.17,Default,Takao,0000,0000,0000,,A lot of coincidences overlapped, \Nmaking everything look overly complex.
+Dialogue: 0,0:16:19.17,0:16:26.00,Default,Takao,0000,0000,0000,,But really, you just switched out \NMurota's matches and poisoned him.
+Dialogue: 0,0:16:26.91,0:16:32.35,Default,Sakurai,0000,0000,0000,,Murota Haruka-san, is what Dr. Ameku\Nsaid the truth of the matter?
+Dialogue: 0,0:16:33.28,0:16:34.25,Default,Haruka,0000,0000,0000,,I...
+Dialogue: 0,0:16:34.25,0:16:35.83,Default,Kagaya,0000,0000,0000,,Don't, Haruka-san!
+Dialogue: 0,0:16:35.83,0:16:37.39,Default,Kagaya,0000,0000,0000,,You don't have to say anything.
+Dialogue: 0,0:16:42.24,0:16:45.62,Default,Kagaya,0000,0000,0000,,It's fine. I'll protect you.
+Dialogue: 0,0:16:51.05,0:16:52.41,Default,Haruka,0000,0000,0000,,You're lying.
+Dialogue: 0,0:16:54.53,0:16:57.86,Default,Haruka,0000,0000,0000,,This whole entire time.
+Dialogue: 0,0:17:00.34,0:17:02.91,Default,Haruka,0000,0000,0000,,No one came to save us.
+Dialogue: 0,0:17:05.79,0:17:08.04,Default,Text,0000,0000,0000,,{\fnGeorgia\bord0.2\shad1\b1\blur0.3\fscx80\fs22\move(472,32,502,32)\frx358\fry352\c&H878381&}Taisho Pharmaceuticals
+Dialogue: 0,0:17:06.01,0:17:08.04,Default,Haruka,0000,0000,0000,,Even when my mother died.
+Dialogue: 0,0:17:08.46,0:17:13.46,Default,Haruka,0000,0000,0000,,Everyone decided it was an accident, \Nand no one was willing to listen.
+Dialogue: 0,0:17:15.67,0:17:19.79,Default,Haruka,0000,0000,0000,,I had no choice but to do something myself.
+Dialogue: 0,0:17:30.69,0:17:31.80,Default,Haruka,0000,0000,0000,,But...
+Dialogue: 0,0:17:32.58,0:17:34.28,Default,Haruka,0000,0000,0000,,It's all over now.
+Dialogue: 0,0:17:35.38,0:17:36.57,Default,Kagaya,0000,0000,0000,,Haruka-san?
+Dialogue: 0,0:17:37.79,0:17:38.91,Default,Takao,0000,0000,0000,,Idiot! Don't!
+Dialogue: 0,0:17:38.91,0:17:39.53,Default,Yu,0000,0000,0000,,Huh?
+Dialogue: 0,0:17:56.30,0:17:57.26,Default,Kagaya,0000,0000,0000,,Haruka-san!
+Dialogue: 0,0:17:57.26,0:17:58.09,Default,Takao,0000,0000,0000,,Damn.
+Dialogue: 0,0:17:58.09,0:18:01.52,Top,Naruse,0000,0000,0000,,It's dangerous! We have to get outside!
+Dialogue: 0,0:17:58.72,0:17:59.89,Default,Kagaya,0000,0000,0000,,Let go!
+Dialogue: 0,0:18:01.52,0:18:04.66,Default,Yu,0000,0000,0000,,Sakurai-san! Please take care of Dr. Takao!
+Dialogue: 0,0:18:02.22,0:18:03.03,Top,Naruse,0000,0000,0000,,Just come with me!
+Dialogue: 0,0:18:03.03,0:18:04.30,Top,Kagaya,0000,0000,0000,,No!
+Dialogue: 0,0:18:05.18,0:18:06.03,Default,Takao,0000,0000,0000,,Kotori!
+Dialogue: 0,0:18:06.03,0:18:07.19,Default,Sakurai,0000,0000,0000,,It's dangerous!
+Dialogue: 0,0:18:09.59,0:18:10.52,Default,Kagaya,0000,0000,0000,,Haruka-san...
+Dialogue: 0,0:18:11.90,0:18:13.06,Default,Kagaya,0000,0000,0000,,Haruka-san.
+Dialogue: 0,0:18:13.06,0:18:14.52,Default,Kagaya,0000,0000,0000,,Haruka-san!
+Dialogue: 0,0:18:15.52,0:18:18.05,Default,Yu,0000,0000,0000,,Let's hurry. At this rate...
+Dialogue: 0,0:18:18.93,0:18:20.75,Default,Haruka,0000,0000,0000,,Leave me alone.
+Dialogue: 0,0:18:20.75,0:18:22.14,Default,Yu,0000,0000,0000,,Haruka-san...
+Dialogue: 0,0:18:22.68,0:18:25.64,Default,Yu,0000,0000,0000,,Let's get out of here first. Please stand up.
+Dialogue: 0,0:18:27.27,0:18:30.17,Default,Haruka,0000,0000,0000,,There's no point in living anymore.
+Dialogue: 0,0:18:45.09,0:18:47.93,Default,Kagaya,0000,0000,0000,,Let go of me! Haruka-san's still inside!
+Dialogue: 0,0:18:47.93,0:18:49.19,Default,Naruse,0000,0000,0000,,Stop! It's too dangerous!
+Dialogue: 0,0:19:02.22,0:19:03.61,Default,Yu,0000,0000,0000,,Aw, crap.
+Dialogue: 0,0:19:10.63,0:19:14.87,Default,Takao,0000,0000,0000,,Kotori!
+Dialogue: 0,0:19:26.92,0:19:28.61,Default,Yu,0000,0000,0000,,Dr. Takao?
+Dialogue: 0,0:19:28.61,0:19:30.46,Default,Yu,0000,0000,0000,,What the hell are you doing?
+Dialogue: 0,0:19:28.98,0:19:30.46,Top,Takao,0000,0000,0000,,Shut up!
+Dialogue: 0,0:19:30.46,0:19:33.35,Default,Takao,0000,0000,0000,,What are dragging your feet for?\N Do you {\i1}want{\i0} to die?
+Dialogue: 0,0:19:33.88,0:19:36.43,Default,Yu,0000,0000,0000,,No, but...
+Dialogue: 0,0:19:38.45,0:19:41.82,Default,Takao,0000,0000,0000,,Murota Haruka. Stand up. Let's go.
+Dialogue: 0,0:19:42.60,0:19:44.49,Default,Haruka,0000,0000,0000,,Leave me alone.
+Dialogue: 0,0:19:45.27,0:19:46.94,Default,Takao,0000,0000,0000,,I'm a doctor.
+Dialogue: 0,0:19:46.94,0:19:49.95,Default,Takao,0000,0000,0000,,I can't turn a blind eye and let you die.
+Dialogue: 0,0:19:51.30,0:19:55.26,Default,Haruka,0000,0000,0000,,You don't know anything about me.
+Dialogue: 0,0:19:55.26,0:19:57.59,Default,Takao,0000,0000,0000,,Yeah, I don't get you {\i1}at all{\i0}.
+Dialogue: 0,0:19:57.59,0:20:01.91,Default,Takao,0000,0000,0000,,A genius like me can't even begin to \Nunderstand the feelings of someone like you.
+Dialogue: 0,0:20:01.91,0:20:03.05,Default,Takao,0000,0000,0000,,But...
+Dialogue: 0,0:20:03.05,0:20:06.26,Default,Takao,0000,0000,0000,,Is this what your mother wanted?
+Dialogue: 0,0:20:06.26,0:20:07.26,Default,Haruka,0000,0000,0000,,Huh?
+Dialogue: 0,0:20:07.56,0:20:10.21,Default,Takao,0000,0000,0000,,Why were you the only one \Nable to leave that house?
+Dialogue: 0,0:20:10.21,0:20:12.77,Default,Takao,0000,0000,0000,,How were {\i1}you{\i0} able to escape Murota's hands?
+Dialogue: 0,0:20:13.16,0:20:17.07,Default,Takao,0000,0000,0000,,Wasn't it because your mother protected you?
+Dialogue: 0,0:20:18.14,0:20:23.88,Default,Takao,0000,0000,0000,,If you die here, your mother's efforts \Nwill be wasted. Are you okay with that?
+Dialogue: 0,0:20:26.22,0:20:28.33,Default,Haruka,0000,0000,0000,,I...
+Dialogue: 0,0:20:28.33,0:20:32.30,Default,Takao,0000,0000,0000,,Don't let the shackles of \Nunreasonable violence beat you.
+Dialogue: 0,0:20:32.30,0:20:34.29,Default,Takao,0000,0000,0000,,Pay for your crimes and live on.
+Dialogue: 0,0:20:42.55,0:20:46.55,Default,Firefighters,0000,0000,0000,,Watch out! Fire department coming through!
+Dialogue: 0,0:20:46.55,0:20:48.05,Default,Firefighters,0000,0000,0000,,Bring that hose around!
+Dialogue: 0,0:20:53.34,0:20:56.89,Default,Kagaya,0000,0000,0000,,Haruka-san, I'm so sorry.
+Dialogue: 0,0:20:57.66,0:21:00.04,Default,Kagaya,0000,0000,0000,,I wasn't able to protect you.
+Dialogue: 0,0:21:02.89,0:21:04.04,Default,Kagaya,0000,0000,0000,,Even so...
+Dialogue: 0,0:21:07.04,0:21:10.38,Default,Kagaya,0000,0000,0000,,I'm so glad you're still alive.
+Dialogue: 0,0:21:13.00,0:21:16.93,Default,Yu,0000,0000,0000,,I wonder what sentences they'll both get.
+Dialogue: 0,0:21:16.93,0:21:21.71,Default,Takao,0000,0000,0000,,I'm not sure about Kagaya, but Haruka \Nwill probably be behind bars for a long time.
+Dialogue: 0,0:21:21.71,0:21:26.59,Default,Takao,0000,0000,0000,,There may be some room for leniency, \Nbut she also involved Kuramoto Aoi.
+Dialogue: 0,0:21:27.45,0:21:31.32,Default,Takao,0000,0000,0000,,But she can still pay for her crimes \Nand gain her freedom in the future.
+Dialogue: 0,0:21:32.10,0:21:33.74,Default,Takao,0000,0000,0000,,As long as she stays alive.
+Dialogue: 0,0:21:35.17,0:21:36.53,Default,Yu,0000,0000,0000,,You're right.
+Dialogue: 0,0:21:38.46,0:21:42.23,Default,Yu,0000,0000,0000,,You were very cool back there, \Nconvincing Haruka-san.
+Dialogue: 0,0:21:42.23,0:21:45.57,Default,Yu,0000,0000,0000,,Ouch! What was that for?
+Dialogue: 0,0:21:45.57,0:21:46.74,Default,Takao,0000,0000,0000,,Shut up.
+Dialogue: 0,0:21:47.62,0:21:51.26,Default,Yu,0000,0000,0000,,Thank you for coming back to save me.
+Dialogue: 0,0:21:52.92,0:21:54.45,Default,Takao,0000,0000,0000,,Good grief.
+Dialogue: 0,0:21:54.88,0:21:56.82,Default,Takao,0000,0000,0000,,You're such a pain in the butt.
+Dialogue: 0,0:21:58.21,0:22:01.18,Top,Takao,0000,0000,0000,,Don't forget to compensate Mai for her bike.
+Dialogue: 0,0:22:01.18,0:22:02.96,Top,Yu,0000,0000,0000,,Huh? {\i1}Me{\i0}?!
+Dialogue: 0,0:23:15.71,0:23:18.21,Default,Text,0000,0000,0000,,{\fnArial Black\an8\fax0.02\fs7\blur0.35\bord0\shad0\fay0.045\fscx85\frz353.9\frx3\fry6\4a&H00&\4c&HFEFBEE&\c&HFEFBEE&\3c&HB2988D&\pos(112.57,110.29)}Tenikai General Hospital
+Dialogue: 1,0:23:18.20,0:23:21.25,Default,Mob C,0000,0000,0000,,I understand. I'll connect you to the ward. \NPlease wait a moment.
+Dialogue: 1,0:23:18.20,0:23:21.25,Top,Mob A,0000,0000,0000,,Were you able to get the receipt \Nfor Yamada-san's insurance claim?
+Dialogue: 0,0:23:20.84,0:23:20.96,Default,Text,0000,0000,0000,,{\an8\fnTimes New Roman\fs22\fscx80\fay0.01\fax-0.05\bord0\shad0\b1\blur0.3\frz343.1\frx4\fry354\c&H302F33&\pos(96.53,231.47)}Complaint
+Dialogue: 0,0:23:20.96,0:23:22.96,Default,Text,0000,0000,0000,,{\an8\fnTimes New Roman\fs22\fscx80\fax-0.05\bord0\shad0\b1\blur0.3\frz343.1\frx4\fry354\c&H302F33&\pos(154.67,89.6)}Complaint
+Dialogue: 0,0:23:20.96,0:23:22.96,Default,Text,0000,0000,0000,,{\an8\fnTimes New Roman\fs22\fscx80\fax-0.25\bord0\shad0\blur0.3\frx4\fry354\c&H302F33&\pos(426.66,198.93)\frz350.9}November 14, 2024
+Dialogue: 0,0:23:20.96,0:23:22.96,Default,Text,0000,0000,0000,,{\an7\fnTimes New Roman\fs16\fscx80\fax-0.25\bord0\shad0\blur0.3\frx4\fry354\c&H302F33&\frz344.5\pos(33.6,215.99)}Plaintiff's Attorney (Lead Counsel) {}Tsugumori Kuwashima
+Dialogue: 1,0:23:21.25,0:23:22.96,Default,Mob B,0000,0000,0000,,Yes, we've received it.
+Dialogue: 0,0:23:23.25,0:23:24.37,Default,Mazuru,0000,0000,0000,,Huh?
+Dialogue: 0,0:23:24.97,0:23:26.47,Default,Text,0000,0000,0000,,{\fnGeorgia\bord0\shad0\blur0.3\b1\fs34\pos(324,141)\frx12\c&H1D1423&}Tokyo District Court
+Dialogue: 0,0:23:24.97,0:23:26.47,Default,Text,0000,0000,0000,,{\fnArial\bord0\shad0\blur0.3\fs22\c&H1D1423&\pos(318.4,288.53)\frx12\fry0\frz0.3483}\N1-1-40A Kusumigaseki, Chiyoda-ku, Tokyo
+Dialogue: 0,0:23:26.47,0:23:28.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\fax-0.09\q2\bord0\shad0\blur0.3\fs22\c&H1D1423&\frz337.3\move(144,186,-240,-100)}\N\h\h1. We demand defendants jointly pay 21,670,500 yen to the plaintiff Suzuhara Momoka, at the rate of 5% per annum\N\h\h\h\h\h\hfrom the day after the date of service of this complaint until payment is made.\N\h2. We demand defendants jointly pay 21,670,500 yen to the plaintiff Suzuhara Soichiro, at the rate of 5% per annum\N\h\h\h\h\hfrom the day after the date of service of this complaint until payment is made.\N3. We demand defendants bear the costs of this lawsuit.
+Dialogue: 0,0:23:26.47,0:23:28.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\fax-0.09\q2\bord0\shad0\blur0.3\fs40\c&H1D1423&\frz337.3\move(214.4,45.87,-169.6,-240.13)}Summary of Demands
+Dialogue: 0,0:23:28.97,0:23:30.47,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HFCFFFC&\frz14.39\pos(33,135)}Suzuhara Momoka
+Dialogue: 0,0:23:28.97,0:23:30.47,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HFCFFFC&\frz14.39\pos(50.67,220.8)}followed instructions for treatment
+Dialogue: 0,0:23:28.97,0:23:30.47,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HFCFFFC&\frz14.39\pos(272,256)}the identified cause
+Dialogue: 0,0:23:28.97,0:23:30.47,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an9\bord0\shad0\blur0.2\fs40\c&H1D1423&\3c&HFCFFFC&\pos(614.93,235.73)\frz13.07}has committed medical \Nmalpractice
+Dialogue: 0,0:23:30.47,0:23:31.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\frz347.2\move(42.67,55.47,42.67,-47.53)}in position.
+Dialogue: 0,0:23:30.47,0:23:31.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\move(34.13,130.13,34.13,27.13)\frz345.7}defense of the hospital staff
+Dialogue: 0,0:23:30.47,0:23:31.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\move(33,214,33,111)\frz344.3}reasonable.
+Dialogue: 0,0:23:30.47,0:23:31.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\move(21.87,293.87,21.87,190.87)\frz342.5}the defendant, Tenikai
+Dialogue: 0,0:23:30.47,0:23:31.97,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\frz342.5\move(22.4,375.73,22.4,272.73)}attempt.
+Dialogue: 0,0:23:31.97,0:23:34.48,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\pos(205.33,54.4)\frz345.2}Ameku Takao's
+Dialogue: 0,0:23:31.97,0:23:34.48,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\frz344.7\pos(30.4,106.13)}underwent examination
+Dialogue: 0,0:23:31.97,0:23:34.48,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\pos(116.8,230.93)\frz344.8}the defendant, Ameku Takao
+Dialogue: 0,0:23:31.97,0:23:34.48,Default,Text,0000,0000,0000,,{\fnTimes New Roman\an1\bord3\shad0\blur0.3\fs40\c&H1D1423&\3c&HEEEEEE&\pos(24,289.6)\frz340.7}Vice-Director
+
+ 
